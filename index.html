@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mandeep Jaglan — AI &amp; ML Engineer</title>
-<meta name="description" content="Mandeep Jaglan — AI & ML engineer specializing in video processing pipelines, computer vision, NLP/RAG systems, and MLOps infrastructure on GCP.">
+<title>Mandeep Jaglan — AI/ML Engineer</title>
+<meta name="description" content="Mandeep Jaglan — AI & ML engineer building production multimodal and video AI, vision-language models, agentic LLM systems, and GPU inference infrastructure.">
 <style>
   :root {
     --bg: #0b1120;
@@ -136,12 +136,13 @@
   <div class="wrap">
     <p class="kicker">Hi, my name is</p>
     <h1>Mandeep Jaglan.</h1>
-    <h2>AI &amp; ML Engineer — video pipelines, computer vision &amp; MLOps.</h2>
+    <h2>AI/ML Engineer — computer vision, multimodal &amp; video AI, LLM systems.</h2>
     <p class="summary">
-      AI &amp; ML engineer with 4+ years of experience across data analytics, NLP pipelines,
-      computer vision systems, and MLOps infrastructure. I build end-to-end video processing
-      pipelines, RAG-based SQL intent systems, OCR and ReID workflows, and scalable ETL
-      infrastructure on GCP. Published author of two open-source Python packages on PyPI.
+      AI/ML engineer with 5 years of experience building and deploying production multimodal,
+      video AI, and agentic systems end to end. Strong in computer vision, vision-language models,
+      fine-tuning, evaluation, and GPU inference infrastructure, with hands-on work across Qwen3-VL,
+      SAM 3, SigLIP, Grounding DINO, and OWLv2. I've built agentic auto-labeling pipelines,
+      client-facing LLM applications, and GPU inference systems processing ~2,000 videos a day.
     </p>
     <div class="links">
       <a class="btn primary" href="mailto:mandeepjaglan04@gmail.com">Get in touch</a>
@@ -161,39 +162,34 @@
         <h4>AI Infrastructure Engineer · <span class="co">Streamingo.ai</span></h4>
         <span class="dates">Oct 2024 — Present</span>
       </div>
-      <p class="sub">Video Processing &amp; ML Infrastructure</p>
+      <p class="sub">Applied ML &amp; Computer Vision</p>
       <ul>
-        <li>Built a RabbitMQ + Redis based cron pipeline ("fizzing") to orchestrate VLM inference on 2,000–4,000 videos per day, generating structured insights and result sheets.</li>
-        <li>Reduced end-to-end pipeline runtime from ~1.5 days of manual processing to under 4 hours via fully automated parallel execution across 7–8 GPUs on 2–3 machines simultaneously.</li>
-        <li>Developed GCS video management scripts for merging, cutting, and preprocessing timestamped video segments prior to inference.</li>
-        <li>Built an end-to-end Jenkins CI/CD pipeline — from video recording through VLM inference to results delivery — with step-wise email notifications and queue polling.</li>
-        <li>Engineered supporting Jenkins jobs: abort/delete stuck queue items, GCS upload/download, dynamic YML generation for Docker startup based on machine type and available GPUs, and data upload to an analytics dashboard.</li>
+        <li>Architected an agentic auto-labeling engine (LangGraph, Qwen3-VL, SigLIP, Label Studio) and doubled box-label AP from 0.23 to 0.47 by fusing SAM 3, OWLv2 and MM-GroundingDINO.</li>
+        <li>Fine-tuned Talk2DINO with LoRA on 13K video clips, raising macro-F1 from 0.06 to 0.22; trained SigLIP and YOLO11 student models that beat Qwen3-VL on several actions.</li>
+        <li>Benchmarked 18 open-source vision models as a mixture-of-experts stack with event-level F1 and holdout testing; shipped the 5 labels that generalized and rolled back 6 that overfit.</li>
+        <li>Trained monthly-calibrated LightGBM review models on 549K detections that auto-close ~30% of videos and gray out 48% of detection work at 91.5% precision.</li>
+        <li>Implemented core basketball tracking components (YOLO, SAM 2, BoxMOT, homography, OCR, team-color clustering) and shot, heatmap and fast-break analytics.</li>
       </ul>
-      <p class="sub">Basketball Minimap Pipeline (Computer Vision)</p>
+      <p class="sub">LLM Applications</p>
       <ul>
-        <li>Designed and built a multi-stage CV pipeline transforming basketball broadcast video into top-down 2D minimap overlays using YOLOv9/v11, SAM 2, BoxMOT, and homography transformation — from unusable prototype to production-ready pilot.</li>
-        <li>Implemented Global Track Association (GTA) to maintain consistent player identities across scenes and occlusions.</li>
-        <li>Built team ReID using KMeansConstrained on HSV histograms; jersey OCR pipeline using FSRCNN super-resolution cross-validated against substitution logs.</li>
-        <li>Applied bidirectional Kalman filtering on court keypoints and linear interpolation of player tracks (up to 45-frame gaps) for smooth minimap rendering.</li>
-        <li>Produced analytics output: shot/turnover location maps, assist arrows, player marking analysis, Gaussian heatmaps, and per-player speed/distance tracking.</li>
-        <li>Integrated a DeepLabel review loop for high-accuracy labeling; designed a SAM 2.1 targeted labeling system to reduce manual effort on future iterations.</li>
+        <li>Deployed a client-facing NLP-to-SQL assistant with intent extraction, FAISS RAG, BigQuery validation and auto charts, running self-hosted Qwen3.5-9B behind RabbitMQ workers.</li>
+        <li>Prototyped live-stream ad context with Gemini, scoring 83 of 84 video windows correct at about $3.20 per stream-hour.</li>
       </ul>
-      <p class="sub">NLP &amp; Conversation Analytics</p>
+      <p class="sub">ML Infrastructure &amp; Data Engineering</p>
       <ul>
-        <li>Built an NLP → intent → BigQuery SQL pipeline for querying fizzing result sheets, with schema-aware prompt engineering, pre/post-processing, and automated chart and insight generation.</li>
+        <li>Automated a GPU video-inference platform for 8 client projects (~2,000 videos per day) in Jenkins, with GPU-aware Docker scaling and self-healing queue monitoring.</li>
+        <li>Built a basketball ETL (MongoDB, REST APIs, Parquet 45x smaller, 10+ games per day) and authored the packages VideoProcToolkit (28 dependent builds) and basketball_datakit.</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="head">
-        <h4>SDE 2 – Machine Learning · <span class="co">Nanonets (via Crewscale)</span></h4>
+        <h4>SDE II, Machine Learning · <span class="co">Nanonets (via Crewscale)</span></h4>
         <span class="dates">Mar 2024 — Sep 2024</span>
       </div>
       <ul>
-        <li>Improved OCR accuracy to 95%+ across 10+ client datasets by optimising LLM configuration, prompt engineering, and building Python pre/post-processing scripts.</li>
-        <li>Fine-tuned a GPT-3 based model for named entity recognition, increasing name identification accuracy by 35%.</li>
-        <li>Automated data workflows using the Nanonets API and AWS S3 to handle 10 TB+ of data efficiently.</li>
-        <li>Built an NLP-driven recruitment search tool (beanbag.ai) converting natural language queries to Elasticsearch and SQL via the Claude API, with PDL person API integration.</li>
+        <li>Improved OCR extraction accuracy to 95%+ across 10+ client datasets and fine-tuned GPT-3 for NER, improving name identification by 35%.</li>
+        <li>Automated API and AWS S3 workflows over 10 TB+ and built a natural-language search on Elasticsearch and SQL.</li>
       </ul>
     </div>
 
@@ -203,11 +199,7 @@
         <span class="dates">Jan 2022 — Feb 2024</span>
       </div>
       <ul>
-        <li>Built a Facebook Ads data retrieval solution using APIs and web scraping, reducing processing time by 86%.</li>
-        <li>Wrote scripts to collect and filter raw panel data from Hadoop, enabling access to 36+ TB of unstructured data.</li>
-        <li>Automated data analysis and reporting with Python, SQL, and Snowflake; created and debugged 100+ SSRS reports.</li>
-        <li>Developed a PySpark logistic regression model predicting panelist churn, improving prediction accuracy by 25%.</li>
-        <li>Built an ML clustering solution to categorize users by web activity, informing UX and marketing strategies.</li>
+        <li>Developed a PySpark churn model that improved accuracy by 25%, and built ingestion over 36 TB of panel data that cut processing time by 86%.</li>
       </ul>
     </div>
   </section>
@@ -216,9 +208,19 @@
     <h3><span class="num">02.</span> Projects</h3>
     <div class="grid">
       <div class="card">
+        <p class="tag">Agentic · Computer Vision</p>
+        <h4>Agentic Auto-Labeling Engine</h4>
+        <p>LangGraph agent over Qwen3-VL, SigLIP and Label Studio that fuses SAM 3, OWLv2 and MM-GroundingDINO, doubling box-label AP from 0.23 to 0.47.</p>
+      </div>
+      <div class="card">
+        <p class="tag">LLM · RAG</p>
+        <h4>NLP-to-SQL Assistant</h4>
+        <p>Client-facing assistant with intent extraction, FAISS RAG, BigQuery validation and auto charts, served by self-hosted Qwen3.5-9B behind RabbitMQ workers.</p>
+      </div>
+      <div class="card">
         <p class="tag">Open Source · PyPI</p>
         <h4>VideoProcToolkit</h4>
-        <p>Python library for video download, multi-backend frame extraction (FFmpeg/OpenCV/Decord), trimming, concatenation, FPS/resolution conversion, thumbnails, and metadata.</p>
+        <p>Python library for video download, multi-backend frame extraction (FFmpeg/OpenCV/Decord), trimming, concatenation, FPS/resolution conversion, thumbnails, and metadata. Used by 28 dependent builds.</p>
         <a class="cardlink" href="https://pypi.org/project/VideoProcToolkit/" target="_blank" rel="noopener">View on PyPI →</a>
       </div>
       <div class="card">
@@ -226,16 +228,6 @@
         <h4>basketball_datakit</h4>
         <p>NBA/NCAA data toolkit: play-by-play, box scores, event classification, lineup tracking, ESPN scraper fallback, and name normalization. (v0.2.3)</p>
         <a class="cardlink" href="https://pypi.org/project/basketball-datakit/" target="_blank" rel="noopener">View on PyPI →</a>
-      </div>
-      <div class="card">
-        <p class="tag">NLP · LLM</p>
-        <h4>Recruitment Search Automation — beanbag.ai</h4>
-        <p>NLP query-to-Elasticsearch/SQL pipeline for recruiter automation, integrated with the PDL person API via the Claude API.</p>
-      </div>
-      <div class="card">
-        <p class="tag">Machine Learning</p>
-        <h4>Panelist Churn Prediction — Comscore</h4>
-        <p>PySpark logistic regression model improving churn prediction accuracy by 25%, built on Hadoop and Snowflake.</p>
       </div>
       <div class="card">
         <p class="tag">Machine Learning</p>
@@ -262,28 +254,20 @@
     <h3><span class="num">03.</span> Skills</h3>
     <div class="skills-grid">
       <div class="skill-group">
-        <h4>Languages</h4>
-        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">PySpark</span><span class="chip">C/C++</span><span class="chip">Shell Scripting</span></div>
+        <h4>ML &amp; Computer Vision</h4>
+        <div class="chips"><span class="chip">PyTorch</span><span class="chip">LoRA</span><span class="chip">LightGBM</span><span class="chip">scikit-learn</span><span class="chip">YOLOv9/v11</span><span class="chip">Grounding DINO</span><span class="chip">OWLv2</span><span class="chip">SAM 2/3</span><span class="chip">SigLIP</span><span class="chip">BoxMOT</span><span class="chip">OCR</span><span class="chip">OpenCV</span></div>
+      </div>
+      <div class="skill-group">
+        <h4>VLMs &amp; LLMs</h4>
+        <div class="chips"><span class="chip">Qwen-VL</span><span class="chip">InternVL</span><span class="chip">LocateAnything-3B</span><span class="chip">Gemini</span><span class="chip">Claude</span><span class="chip">RAG</span><span class="chip">FAISS</span><span class="chip">LangGraph</span><span class="chip">vLLM</span><span class="chip">Prompt Engineering</span></div>
+      </div>
+      <div class="skill-group">
+        <h4>Infrastructure</h4>
+        <div class="chips"><span class="chip">Jenkins</span><span class="chip">Docker</span><span class="chip">NVIDIA GPU containers</span><span class="chip">Celery</span><span class="chip">RabbitMQ</span><span class="chip">Redis</span><span class="chip">FastAPI</span><span class="chip">Bitbucket Pipelines</span><span class="chip">OpenTelemetry</span></div>
       </div>
       <div class="skill-group">
         <h4>Data &amp; Cloud</h4>
-        <div class="chips"><span class="chip">BigQuery</span><span class="chip">GCP/GCS</span><span class="chip">AWS S3</span><span class="chip">Snowflake</span><span class="chip">Hadoop</span><span class="chip">Hive</span><span class="chip">Docker</span></div>
-      </div>
-      <div class="skill-group">
-        <h4>MLOps &amp; Infra</h4>
-        <div class="chips"><span class="chip">Jenkins CI/CD</span><span class="chip">RabbitMQ</span><span class="chip">Redis</span><span class="chip">ETL Pipelines</span></div>
-      </div>
-      <div class="skill-group">
-        <h4>CV &amp; ML</h4>
-        <div class="chips"><span class="chip">YOLOv9/v11</span><span class="chip">SAM 2</span><span class="chip">BoxMOT</span><span class="chip">Homography</span><span class="chip">OCR</span><span class="chip">ReID</span><span class="chip">Kalman Filter</span></div>
-      </div>
-      <div class="skill-group">
-        <h4>NLP &amp; LLM</h4>
-        <div class="chips"><span class="chip">RAG Pipelines</span><span class="chip">Prompt Engineering</span><span class="chip">LLM Fine-tuning</span><span class="chip">Claude API</span></div>
-      </div>
-      <div class="skill-group">
-        <h4>Libraries &amp; Tools</h4>
-        <div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">TensorFlow</span><span class="chip">FFmpeg</span><span class="chip">OpenCV</span><span class="chip">Git</span><span class="chip">Linux</span><span class="chip">Power BI</span><span class="chip">SSRS</span></div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">GCP</span><span class="chip">BigQuery</span><span class="chip">AWS S3</span><span class="chip">MongoDB</span><span class="chip">Parquet</span><span class="chip">PySpark</span><span class="chip">Hadoop</span><span class="chip">Hive</span><span class="chip">Snowflake</span></div>
       </div>
     </div>
   </section>
@@ -298,9 +282,9 @@
       <div class="panel">
         <h4>Certifications</h4>
         <ul>
+          <li>GCP Cloud Engineering &amp; ML — Qwiklabs</li>
           <li>SQL for Data Science — Coursera</li>
           <li>Algorithmic Toolbox — Coursera</li>
-          <li>GCP Cloud Engineering &amp; ML — Qwiklabs</li>
         </ul>
       </div>
     </div>
@@ -310,9 +294,9 @@
     <h3><span class="num">05.</span> Beyond Work</h3>
     <div class="panel">
       <ul>
-        <li>Mentored 5 interns in data validation and quality control</li>
+        <li>Mentored 5 interns in data validation and quality control at Comscore</li>
         <li>Coordinated Google DSC AI/ML Club</li>
-        <li>Led team at Smart India Hackathon (Android app)</li>
+        <li>Team Lead, Smart India Hackathon (Android app)</li>
         <li>Managed programming community for GeeksforGeeks events</li>
         <li>NSS volunteer — education for underprivileged children</li>
       </ul>
