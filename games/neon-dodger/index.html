@@ -139,7 +139,7 @@ const scoreEl=document.getElementById('score'),coinsEl=document.getElementById('
 function hud(){
   scoreEl.textContent=Math.floor(score);
   coinsEl.textContent=coinCount;
-  livesEl.textContent='🛡'.repeat(Math.max(0,lives))||'—';
+  livesEl.textContent='🛡'.repeat(Math.max(0,lives))||'-';
 }
 function reset(){
   for(const m of obs)scene.remove(m);obs.length=0;
