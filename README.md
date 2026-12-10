@@ -1,6 +1,6 @@
 # mandeep0402.github.io
 
-Personal homepage of **Mandeep Jaglan** — AI & ML Engineer.
+Personal homepage of **Mandeep Jaglan**, AI/ML Engineer.
 
 Live at [https://mandeep0402.github.io](https://mandeep0402.github.io)
 
